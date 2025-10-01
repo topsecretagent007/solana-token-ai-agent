@@ -32,7 +32,7 @@ jobs:
       - name: "Setup Environment"
         uses: ./.github/actions/setup-uv
       - name: Run benchmarks
-        uses: CodSpeedHQ/action@v3
+        uses: CodSpeedHQ/action@v4
         with:
             token: ${{ secrets.CODSPEED_TOKEN }}
             run: |
