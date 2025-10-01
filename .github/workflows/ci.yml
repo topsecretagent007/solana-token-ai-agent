@@ -70,7 +70,7 @@ jobs:
       starter-projects-changes: ${{ steps.filter.outputs.starter-projects-changes }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: ${{ inputs.branch || github.ref }}
       - name: Filter Paths
